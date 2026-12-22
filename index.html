@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anshu Kumar Yadav — Portfolio</title>
+  <meta
+    name="description"
+    content="Static portfolio of Anshu Kumar Yadav — 1st Year B.Tech CSE (AI) student at Newton School of Technology, SMRU Campus, Hyderabad. Python learner, CLI user, Hacktoberfest & ICPC participant."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Animated Background Graphics -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-orb orb-1" aria-hidden="true"></div>
+  <div class="bg-orb orb-2" aria-hidden="true"></div>
+  <div class="bg-orb orb-3" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="#top" class="brand">
+        <span class="brand-mark">&gt;_</span>
+        <span class="brand-text">AKY<span class="accent">.dev</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#connect">Connect</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero container">
+      <div class="hero-content">
+        <div class="status-pill reveal reveal-1">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span>1st Year B.Tech CSE (AI) · NST SMRU Hyderabad</span>
+        </div>
+
+        <h1 class="hero-title reveal reveal-2">
+          Hi, I'm <span class="gradient-text">Anshu Kumar Yadav</span>
+        </h1>
+
+        <p class="hero-subtitle reveal reveal-3">
+          A curious builder from <strong>India</strong> learning <strong>Python</strong>, working fluently with the <strong>CLI</strong>, and solving real-time problems through <strong>vibe coding</strong>, <strong>Hacktoberfest</strong>, and <strong>ICPC</strong>.
+        </p>
+
+        <div class="hero-actions reveal reveal-4">
+          <a href="#experience" class="btn btn-primary">
+            <span>View Milestones</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14"></path>
+              <path d="m12 5 7 7-7 7"></path>
+            </svg>
+          </a>
+          <a href="#skills" class="btn btn-ghost">Explore Toolkit</a>
+        </div>
+
+        <div class="hero-meta reveal reveal-5">
+          <div class="meta-chip">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <span>India · Hyderabad</span>
+          </div>
+          <div class="meta-chip">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <polyline points="4 17 10 11 4 5"></polyline>
+              <line x1="12" y1="19" x2="20" y2="19"></line>
+            </svg>
+            <span>CLI &amp; Python</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pure CSS Animated Terminal Graphic -->
+      <div class="hero-visual reveal reveal-3">
+        <div class="terminal-card">
+          <div class="terminal-bar">
+            <div class="terminal-dots" aria-hidden="true">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+            <span class="terminal-title">anshu@nst-smru: ~/portfolio</span>
+            <span class="terminal-badge">zsh</span>
+          </div>
+
+          <div class="terminal-body">
+            <div class="term-line line-1">
+              <span class="prompt">$</span>
+              <span class="cmd">whoami</span>
+            </div>
+            <div class="term-output line-2">
+              Anshu Kumar Yadav — CSE (AI) Undergraduate
+            </div>
+
+            <div class="term-line line-3">
+              <span class="prompt">$</span>
+              <span class="cmd">cat profile.json</span>
+            </div>
+            <div class="term-output code-block line-4">
+              <span class="brace">{</span><br />
+              &nbsp;&nbsp;<span class="key">"campus"</span>: <span class="str">"NST SMRU, Hyderabad"</span>,<br />
+              &nbsp;&nbsp;<span class="key">"year"</span>: <span class="str">"1st Year B.Tech"</span>,<br />
+              &nbsp;&nbsp;<span class="key">"learning"</span>: <span class="str">"Python"</span>,<br />
+              &nbsp;&nbsp;<span class="key">"events"</span>: [<span class="str">"Hacktoberfest"</span>, <span class="str">"ICPC"</span>]<br />
+              <span class="brace">}</span>
+            </div>
+
+            <div class="term-line line-5">
+              <span class="prompt">$</span>
+              <span class="cmd">./build --mode=vibe-coding</span>
+              <span class="cursor" aria-hidden="true"></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Floating CSS Orbit Graphic -->
+        <div class="orbit-widget" aria-hidden="true">
+          <div class="orbit-ring ring-outer"></div>
+          <div class="orbit-ring ring-inner"></div>
+          <div class="orbit-core">AI</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Education Section -->
+    <section id="about" class="section container">
+      <div class="section-head">
+        <span class="section-tag">01 // OVERVIEW</span>
+        <h2>Education &amp; Hands-On Focus</h2>
+      </div>
+
+      <div class="bento-grid">
+        <article class="card card-wide">
+          <div class="card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+              <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+            </svg>
+          </div>
+          <h3>Newton School of Technology — SMRU Campus</h3>
+          <p class="card-meta">Hyderabad, India · B.Tech in CSE (AI) · 1st Year</p>
+          <p>
+            Currently pursuing my undergraduate degree in Computer Science &amp; Engineering with an Artificial Intelligence specialization. Focusing on building real-world engineering habits early through hands-on experimentation, CLI workflows, and algorithmic practice.
+          </p>
+        </article>
+
+        <article class="card card-accent">
+          <div class="ai-graphic" aria-hidden="true">
+            <div class="node n1"></div>
+            <div class="node n2"></div>
+            <div class="node n3"></div>
+            <div class="node n4"></div>
+            <div class="pulse-ring"></div>
+          </div>
+          <h3>Hands-On Approach</h3>
+          <p>
+            I learn by doing — whether it's navigating systems from the command line, writing Python scripts, or shipping real-time solutions during coding events.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section container">
+      <div class="section-head">
+        <span class="section-tag">02 // TOOLKIT</span>
+        <h2>Core Skills &amp; Learning Stack</h2>
+      </div>
+
+      <div class="skills-grid">
+        <article class="skill-card">
+          <div class="skill-top">
+            <div class="skill-icon python-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2c-3 0-5 1.5-5 4v3h5v1H6c-2.5 0-4 2-4 5s1.5 5 4 5h2v-3c0-2 1.5-3.5 3.5-3.5h5c1.5 0 2.5-1 2.5-2.5V6c0-2.5-2-4-7-4Z"></path>
+                <circle cx="9.5" cy="5.5" r="0.8" fill="currentColor"></circle>
+                <path d="M12 22c3 0 5-1.5 5-4v-3h-5v-1h6c2.5 0 4-2 4-5s-1.5-5-4-5h-2v3c0 2-1.5 3.5-3.5 3.5h-5C10 13.5 9 14.5 9 16v2c0 2.5 2 4 3 4Z"></path>
+              </svg>
+            </div>
+            <span class="skill-level">Active Learning</span>
+          </div>
+          <h3>Python</h3>
+          <p>Building programming fundamentals, problem-solving logic, and AI-oriented foundations.</p>
+          <div class="progress-track" aria-label="Python learning momentum">
+            <div class="progress-fill fill-python"></div>
+          </div>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-top">
+            <div class="skill-icon cli-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="4" width="20" height="16" rx="3"></rect>
+                <path d="m7 10 3 3-3 3"></path>
+                <path d="M13 16h4"></path>
+              </svg>
+            </div>
+            <span class="skill-level">Hands-On</span>
+          </div>
+          <h3>CLI &amp; Terminal</h3>
+          <p>Comfortable working directly in the command-line interface for navigation, tooling, and project workflows.</p>
+          <div class="progress-track" aria-label="CLI proficiency">
+            <div class="progress-fill fill-cli"></div>
+          </div>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-top">
+            <div class="skill-icon vibe-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"></path>
+              </svg>
+            </div>
+            <span class="skill-level">Real-Time</span>
+          </div>
+          <h3>Vibe Coding</h3>
+          <p>Rapidly prototyping and solving real-time project challenges by pairing clear intent with modern workflows.</p>
+          <div class="progress-track" aria-label="Vibe coding experience">
+            <div class="progress-fill fill-vibe"></div>
+          </div>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-top">
+            <div class="skill-icon algo-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="3"></circle>
+                <path d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48 2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48 2.83-2.83"></path>
+              </svg>
+            </div>
+            <span class="skill-level">Competitive</span>
+          </div>
+          <h3>Problem Solving</h3>
+          <p>Sharpening analytical thinking and algorithmic speed through competitive programming and CSE (AI) study.</p>
+          <div class="progress-track" aria-label="Problem solving focus">
+            <div class="progress-fill fill-algo"></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Experience & Milestones Section -->
+    <section id="experience" class="section container">
+      <div class="section-head">
+        <span class="section-tag">03 // MILESTONES</span>
+        <h2>Experience &amp; Participation</h2>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-item">
+          <div class="timeline-marker" aria-hidden="true">
+            <span class="marker-dot"></span>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <span class="badge badge-cyan">Open Source &amp; Real-Time Build</span>
+              <span class="timeline-place">Hacktoberfest</span>
+            </div>
+            <h3>Hacktoberfest Participant</h3>
+            <p>
+              Participated in Hacktoberfest and solved a real-time project challenge using vibe coding — applying hands-on problem solving to deliver working results.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Hacktoberfest</span>
+              <span class="tag">Vibe Coding</span>
+              <span class="tag">Real-Time Project</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <div class="timeline-marker" aria-hidden="true">
+            <span class="marker-dot"></span>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <span class="badge badge-violet">Competitive Programming</span>
+              <span class="timeline-place">ICPC</span>
+            </div>
+            <h3>ICPC Participant</h3>
+            <p>
+              Competed in the International Collegiate Programming Contest (ICPC), gaining hands-on exposure to algorithmic thinking, logic under time constraints, and team problem solving.
+            </p>
+            <div class="tag-row">
+              <span class="tag">ICPC</span>
+              <span class="tag">Algorithms</span>
+              <span class="tag">Logic</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <div class="timeline-marker" aria-hidden="true">
+            <span class="marker-dot"></span>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <span class="badge badge-emerald">Undergraduate Degree</span>
+              <span class="timeline-place">1st Year</span>
+            </div>
+            <h3>B.Tech in CSE (AI) — Newton School of Technology</h3>
+            <p>
+              Studying at Newton School of Technology, SMRU Campus, Hyderabad. Building a strong foundation in Python, CLI workflows, and Artificial Intelligence concepts.
+            </p>
+            <div class="tag-row">
+              <span class="tag">NST SMRU Hyderabad</span>
+              <span class="tag">CSE (AI)</span>
+              <span class="tag">Python &amp; CLI</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Connect Section -->
+    <section id="connect" class="section container">
+      <div class="cta-box">
+        <div class="cta-glow" aria-hidden="true"></div>
+        <span class="section-tag">04 // CONNECT</span>
+        <h2>Let's Build &amp; Learn Together</h2>
+        <p>
+          Always excited to collaborate on Python projects, hackathons, competitive programming, and real-time builds.
+        </p>
+        <div class="cta-links">
+          <a href="#top" class="btn btn-primary">Back to Top</a>
+          <a href="#experience" class="btn btn-ghost">Review Milestones</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>Anshu Kumar Yadav · Hyderabad, India</p>
+      <p class="footer-note">Crafted with pure HTML &amp; CSS</p>
+    </div>
+  </footer>
+</body>
+</html>
